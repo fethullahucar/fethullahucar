@@ -1,0 +1,17 @@
+<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- K Letter with modern design -->
+  <path d="M5 10 L5 40 M5 25 L20 10 M5 25 L20 40" stroke="#C71132" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Circular accent -->
+  <circle cx="12.5" cy="25" r="15" stroke="#C71132" stroke-width="1.5" fill="none" opacity="0.3"/>
+
+  <!-- Company name -->
+  <text x="35" y="30" font-family="Outfit, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">
+    Kleawork
+  </text>
+
+  <!-- Tagline -->
+  <text x="35" y="42" font-family="Outfit, sans-serif" font-size="8" font-weight="400" fill="#C71132">
+    DIGITAL AGENCY
+  </text>
+</svg>
