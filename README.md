@@ -1,8 +1,8 @@
-# 👨‍💻 Fethullah Uçar
+# 👨‍💻 Yiğit Alp Uçar
 
 ## 📱 Contact
-📧 **Email:** [hello@fethullahucar.com](mailto:hello@fethullahucar.com)  
-🔗 **Website:** [fethullahucar.com](https://fethullahucar.com)  
+📧 **Email:** [hello@yigitalp.dev](mailto:hello@yigitalp.dev)  
+🔗 **Website:** [yigitalp.dev](https://yigitalp.dev)  
 📍 **Location:** Türkiye  
 
 ---
